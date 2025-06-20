@@ -16,6 +16,9 @@ const DBPATH = '/projects_img/Dubious-Studio/';
 const LLMWPATH = '/projects_img/LLM-Smart-Watch/';
 const SLAMRPATH = '/projects_img/SLAM_Rover/';
 const WBTHRPATH = '/projects_img/Web-Connected-Therm/';
+const BJPATH = '/projects_img/Baba-Jamz/';
+const NERFPATH = '/projects_img/NERF/';
+const CARPATH = '/projects_img/sound-car/';
 
 const projects = [
 	{
@@ -73,6 +76,37 @@ const projects = [
 		github: 'https://github.com/roboticsatiowa',
 		tags: ["ROS2", "Docker", "Nvidia Jetson", "Perception", "Sensor Fusion", "Linux", "SLAM", "Data Visualization", "Computer Vision"]
 	},
+  {
+		title: 'Neural Radiance Fields (NeRFs) Implementation for 3D Reconstruction',
+		description: (
+			<ul className="list-disc list-inside space-y-1 text-gray-400">
+				<li>Developed a Neural Radiance Fields (NeRF) model from the ground up, inspired by the pivotal paper on NeRF available at <a href="https://arxiv.org/abs/2003.08934" target="_blank">arxiv.org/abs/2003.08934</a>. </li>
+        <li>The objective was to create highly detailed and photorealistic 3D models from a set of 2D images, a capability critical for robotic vision and perception systems.</li>
+        <li>Designed a custom dataset loader for efficiently handling and preprocessing input images.</li>
+        <li>Utilizing CUDA for parallel computation, enabling rapid processing of large datasets.</li>
+        <li>Applied advanced machine learning techniques, including positional encoding and ray tracing algorithms, to capture the intricate details of 3D scenes.</li>
+        <li>Integration with PyTorch for dynamic computational graph generation and backpropagation.</li>
+			</ul>
+			),
+		media: [NERFPATH + 'lego.gif', NERFPATH + 'CUDA.jpg'],
+		github: 'https://github.com/max-proj17/Machine-Learning-Projects/blob/main/Nerf_Imp.ipynb',
+		tags: [ "PyTorch", "CUDA", "3D Reconstruction", "Perception"]
+	},
+  {
+		title: 'Baba Jamz v1 - AI Music Generation and Visualization',
+		description: (
+			<ul className="list-disc list-inside space-y-1 text-gray-400">
+				<li>Developed a Node.js backend with Express for robust server-side scripting and API processing.</li>
+        <li>Integrated OpenAI & Replicate for AI-driven music creation, enhanced by FFmpeg for media processing.</li>
+        <li>Built a reactive client-side UI using React and animated 3D graphics with Three.js for music visualization.</li>
+        <li>Utilized Vite for efficient project building and included tools like eslint for code quality assurance.</li>
+        <li>Incorporated AI models for content generation, enabling users to create music and album covers from prompts.</li>
+			</ul>
+			),
+		media: [BJPATH + 'img2 (2).PNG', BJPATH + 'img2 (1).gif', BJPATH + 'img2 (1).png', BJPATH + 'img2 (3).png', BJPATH + 'img2 (4).png'],
+		github: 'https://github.com/max-proj17/Baba-Jamz-v1',
+		tags: [ "React", "Node.js", "Express.js", "Three.js", "Vite", "LLM's", "Replicate", "FFmpeg", "Stable Diffusion Models"]
+	},
 	{
 		title: 'Infrared Security System',
 		description: (
@@ -84,6 +118,18 @@ const projects = [
 		media: [ISSPATH + 'img1.png', ISSPATH + 'img2.jpg', ISSPATH + 'img3.png', ISSPATH + 'img4.png', ISSPATH + 'img5.png', ISSPATH + 'img6.png', ISSPATH + 'vid1.mp4'],
 		github: '',
 		tags: ["WiFi", "Diodes", "Signal Processing", "Filtering", "Capacitors", "MOSFET", "Amplifiers", "BJTs", "Raspberry Pi", "Infrared (IR)"]
+	},
+  {
+		title: 'Joystick Controlled Audio Feedback Car',
+		description: (
+			<ul className="list-disc list-inside space-y-1 text-gray-400">
+				<li>Implemented C-code to turn inputs from two joysticks translated by ADCs into PWM output values for a motor driver that controls 12V motors. Processed all input values into a pseudo normal distribution to create smooth speed transitions.</li>
+				<li>Constructed an audio circuit with project partner, utilizing a 555 Timer Voltage Controlled Oscillator, DAC (with I2C), interrupts, amplifier, and speaker, to turn distance measurements from an ultrasonic sensor into audible sound.</li>
+			</ul>
+			),
+		media: [CARPATH + 'Ccar.jpg', CARPATH + 'img1.jpg'],
+		github: 'https://github.com/max-proj17/Embedded-Systems-Projects',
+		tags: ["C", "Oscillators", "Electronics", "I2C", "ATMega328p Microcontroller", "Interrupts", "UART", "Embedded Systems"]
 	}
 ];
 
