@@ -4,29 +4,12 @@ import { motion } from 'framer-motion';
 import { GraduationCap, Calendar, MapPin, BookOpen, Award, FileText, ExternalLink } from 'lucide-react';
 import { ScrollAnimation } from '@/components/ScrollAnimation';
 import Image from 'next/image';
+import educationJson from '@/content/education.json';
+
+// Entries live in src/content/education.json; images in public/education/.
+const educationData = educationJson.map((e) => ({ ...e, image: '/education/' + e.image }));
 
 const Education = () => {
-	const educationData = [
-		{
-			school: "The University of Iowa",
-			location: "Iowa City, IA, USA",
-			duration: "September 2020 - Spring 2024",
-			degree: "B.S.E in Electrical Engineering",
-			image: "/education/iowa.jpg",
-			coursework: [
-				"Embedded Systems",
-				"Differential Equations",
-				"Nonlinear Control Systems",
-				"Computer Architecture",
-				"Software Design",
-				"Algorithims",
-				"Applied Machine Learning",
-			],
-			description: "At the University of Iowa, I developed a strong foundation in systems-level software engineering, with a focus on writing high-performance, reliable code for embedded and control applications. Through hands-on research in a NASA-funded program, I gained experience building critical software under real-world constraints—delivering tools for data acquisition, hardware communication, and satellite simulation on tight deadlines."
-		},
-		
-	];
-
 	return (
 		<div className="min-h-screen pt-20 px-4 max-w-6xl mx-auto pb-20">
 			<ScrollAnimation>

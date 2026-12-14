@@ -1,0 +1,55 @@
+[
+	{
+		"title": "Embedded Software Engineer",
+		"company": "John Deere",
+		"location": "On-Site",
+		"period": "Aug 2026 - Present",
+		"type": "Full-time",
+		"image": "jd.jpg",
+		"description": []
+	},
+	{
+		"title": "Autonomy Software Engineer 1",
+		"company": "Hexagon's Autonomy & Positioning Division",
+		"location": "On-Site",
+		"period": "Jun 2024 - Jun 2026",
+		"type": "Full-time",
+		"image": "hex-lex.jpg",
+		"description": [
+			"Developed real-time autonomy software in C++ for Lexus SUV, Kenworth truck, and road-train platforms across the full stack, including sensor fusion, path planning and localization distributed over RTI DDS."
+		]
+	},
+	{
+		"title": "Electrical Engineer",
+		"company": "TRACERS UIowa x NASA",
+		"location": "On-Site",
+		"period": "Feb 2023 - May 2024",
+		"type": "Part-time",
+		"image": "tracers-max.jpg",
+		"description": [
+			"Built Python test-automation and data-acquisition tools (Modbus TCP, VISA/SCPI, SPI) and Verilog FPGA testbenches for NASA satellite instruments."
+		]
+	},
+	{
+		"title": "Software Engineering Researcher",
+		"company": "Holo Reality Labs (University of Iowa)",
+		"location": "On-Site",
+		"period": "Sep 2023 - May 2024",
+		"type": "Part-time",
+		"image": "hlr.jpg",
+		"description": [
+			"Built APEX, a Llama 3.1-powered Afib patient-education tool now in hospital use, running local LLMs to keep medical records secure."
+		]
+	},
+	{
+		"title": "Research Intern",
+		"company": "University of Chicago Medicine",
+		"location": "On-site",
+		"period": "Jun 2019 - Nov 2019",
+		"type": "Full-time",
+		"image": "ucm.jpg",
+		"description": [
+			"Researched reversing the complete denaturation of the trypsin protein with copolymers, presenting findings to Dr. Raphael C. Lee's research team."
+		]
+	}
+]

@@ -1,0 +1,19 @@
+[
+	{
+		"school": "The University of Iowa",
+		"location": "Iowa City, IA, USA",
+		"duration": "September 2020 - Spring 2024",
+		"degree": "B.S.E in Electrical Engineering",
+		"image": "iowa.jpg",
+		"coursework": [
+			"Embedded Systems",
+			"Differential Equations",
+			"Nonlinear Control Systems",
+			"Computer Architecture",
+			"Software Design",
+			"Algorithims",
+			"Applied Machine Learning"
+		],
+		"description": "At the University of Iowa, I developed a strong foundation in systems-level software engineering, with a focus on writing high-performance, reliable code for embedded and control applications. Through hands-on research in a NASA-funded program, I gained experience building critical software under real-world constraints—delivering tools for data acquisition, hardware communication, and satellite simulation on tight deadlines."
+	}
+]

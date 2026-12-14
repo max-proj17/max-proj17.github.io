@@ -4,60 +4,11 @@ import { motion } from 'framer-motion';
 import { Briefcase, MapPin, Building2, ExternalLink, ArrowRight } from 'lucide-react';
 import { ScrollAnimation } from '@/components/ScrollAnimation';
 
-const experiences = [
-	{
-		title: "Autonomy Software Engineer 1",
-		company: "Hexagon's Autonomy & Positioning Division",
-		location: "On-Site",
-		period: "Jun 2024 - Present",
-		type: "Full-time",
-		image: "/experience/hex-lex.jpg",
-		description: [
-			"Developed a C++ trailer dynamics simulator for autonomous trucks using multithreading and DDS/ROS middleware for precise relative position tracking.",
-			"Built a C++ Dead Reckoning Simulator integrating A-Kit’s curvature algorithms to match and improve the localization team’s Python-based estimator for accurate path tracking.",
-			"Co-developed a Python Dash app with Pandas and Plotly for CSV validation and real-time visualization of CAN logs, navigation data, controller outputs, and map overlays—used company-wide across international teams."
-		]
-	},
-	{
-		title: "Electrical Engineer",
-		company: "TRACERS UIowa x NASA",
-		location: "On-Site",
-		period: "Feb 2023 - May 2024",
-		type: "Part-time",
-		image: "/experience/tracers-max.jpg",
-		description: [
-			"Engineered a system focused on acquiring real-time temperature control data from a Thermal Control Unit (TCU) with Ethernet Modbus TCP using the Watlow F4T Process Controller.",
-			"Developed Python software tools for teams to synchronize testing across equipment such as waveform generators and power supplies (via VISA and SCPI commands). Utilized MATLAB and Raspberry Pi to monitor ADC outputs sent via SPI.",
-			"Wrote Verilog testbenches and modules for FPGAs to test space instrument timing systems.",
-			"Contributed to design of Low-Voltage Differential Signaling (LVDS) embedded system via Altium to process CCSDS packets from satellite instruments to simulate receiving data from a rocket."
-		]
-	},
-	{
-		title: "Software Engineering Researcher",
-		company: "Holo Reality Labs (University of Iowa)",
-		location: "On-Site",
-		period: "Sep 2023 - May 2024",
-		type: "Part-time",
-		image: "/experience/hlr.jpg",
-		description: [
-			"Built a Python-based AI tool (APEX) using Llama 3.1 for Afib patient education, now in hospital use.Integrated local LLMs for secure medical record processing.",
-			"Contributed to research on a Unity-based VR eye exam app, ensuring in-game measurements and VR visuals accurately mirror real-life values for reliable assessments."
-		]
-	},
-	{
-		title: "Research Intern",
-		company: "University of Chicago Medicine",
-		location: "On-site",
-		period: "Jun 2019 - Nov 2019",
-		type: "Full-time",
-		image: "/experience/ucm.jpg",
-		description: [
-			"Researched the reversibility of the complete denaturation of the Trypsin Protein with different Copolymers.",
-			"Conferred with Dr. Raphael C. Lee and a team of graduate-student researchers every week to provide project updates. ",
-			"Presented results at the end of the internship."
-		]
-	},
-];
+import experienceData from '@/content/experience.json';
+import { RichText } from '@/components/RichText';
+
+// Entries live in src/content/experience.json; images in public/experience/.
+const experiences = experienceData.map((e) => ({ ...e, image: '/experience/' + e.image }));
 
 const Experience = () => {
 	return (
@@ -99,7 +50,7 @@ const Experience = () => {
 												className="flex items-start gap-3 text-gray-300 text-sm sm:text-base"
 											>
 												<ArrowRight className="w-5 h-5 mt-0.5 text-gray-400 flex-shrink-0" />
-												<span className="leading-relaxed">{item}</span>
+												<span className="leading-relaxed"><RichText text={item} /></span>
 											</li>
 										))}
 									</ul>

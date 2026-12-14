@@ -34,7 +34,7 @@ const Footer = () => {
 							<span className="text-xl font-bold text-white">Maximelio Finch</span>
 						</Link>
 						<p className="text-sm text-gray-400">
-							Software Developer based in Chicago, IL.
+							Software Developer based in Des Moines, IA.
 						</p>
 					</div>
 

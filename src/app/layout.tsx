@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+import type { Metadata, Viewport } from 'next';
 import { Inter } from 'next/font/google';
 import Background3D from '@/components/Background3D';
 import Navbar from '@/components/Navbar';
@@ -13,6 +13,13 @@ const inter = Inter({
 	preload: true,
 });
 
+export const viewport: Viewport = {
+	width: 'device-width',
+	initialScale: 1,
+	maximumScale: 5,
+	themeColor: '#000000',
+};
+
 export const metadata: Metadata = {
 	title: 'Maximelio Finch - Software Developer',
 	description: 'Maximelio Finch - Full Stack Developer specializing in MERN stack, React.js, Node.js, and modern web technologies. Expert in database development and web applications.',
@@ -20,8 +27,6 @@ export const metadata: Metadata = {
 	authors: [{ name: 'Maximelio Finch' }],
 	creator: 'Maximelio Finch',
 	manifest: '/manifest.json',
-	themeColor: '#000000',
-	viewport: 'width=device-width, initial-scale=1, maximum-scale=5',
 	openGraph: {
 		type: 'website',
 		locale: 'en_US',

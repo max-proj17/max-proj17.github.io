@@ -1,0 +1,147 @@
+[
+	{
+		"title": "Sensor-Fused Self-Balancing Robot",
+		"folder": "Balance-Bot",
+		"description": [
+			"Developed real-time control software in C++ on ESP32-S3 using FreeRTOS.",
+			"Implemented PID control for optimal balance and stability.",
+			"Acquired sensor data via I²C (IMU) and direct ADC (magnetic encoders) for flexible signal acquisition.",
+			"Created a PyBullet Simulation for rapid testing of control algorithms and Kalman filter.",
+			"Built a ROS2/Gazebo Docker container to run hardware-in-the-loop testing of C++ control code."
+		],
+		"github": "https://github.com/max-proj17/Robotics-Projects/wiki",
+		"tags": [
+			"C/C++",
+			"Embedded Systems",
+			"RTOS",
+			"Docker",
+			"Control Systems Design",
+			"Kalman Filtering",
+			"ROS2",
+			"Gazebo",
+			"PyBullet",
+			"Multithreading"
+		]
+	},
+	{
+		"title": "SLAM Point Cloud Extraction Pipeline for Rover Autonomy",
+		"folder": "SLAM_Rover",
+		"description": [
+			"Employed the Intel RealSense SDK and OpenCV in Python to configure a Nvidia Jetson Xavier NX for real-time depth and color frame streaming from an Intel RealSense D435i camera. Advanced image processing converted frames to numpy arrays and applied color maps to depth images for side-by-side display, demonstrating proficiency in depth mapping.",
+			"Isaac ROS SLAM (Simultaneous Localization and Mapping) nodes for point cloud extraction and rosbag recording. This process was visualized in RViz. The point cloud map produced was instrumental for autonomous navigation, facilitating future integration with Nav2."
+		],
+		"github": "https://github.com/roboticsatiowa",
+		"tags": [
+			"ROS2",
+			"Docker",
+			"Nvidia Jetson",
+			"Perception",
+			"Sensor Fusion",
+			"Linux",
+			"SLAM",
+			"Data Visualization",
+			"Computer Vision"
+		]
+	},
+	{
+		"title": "Neural Radiance Fields (NeRFs) Implementation for 3D Reconstruction",
+		"folder": "NERF",
+		"description": [
+			"Developed a Neural Radiance Fields (NeRF) model from the ground up, inspired by the pivotal paper on NeRF available at [arxiv.org/abs/2003.08934](https://arxiv.org/abs/2003.08934).",
+			"The objective was to create highly detailed and photorealistic 3D models from a set of 2D images, a capability critical for robotic vision and perception systems.",
+			"Designed a custom dataset loader for efficiently handling and preprocessing input images.",
+			"Utilizing CUDA for parallel computation, enabling rapid processing of large datasets.",
+			"Applied advanced machine learning techniques, including positional encoding and ray tracing algorithms, to capture the intricate details of 3D scenes.",
+			"Integration with PyTorch for dynamic computational graph generation and backpropagation."
+		],
+		"github": "https://github.com/max-proj17/Machine-Learning-Projects/blob/main/Nerf_Imp.ipynb",
+		"tags": [
+			"PyTorch",
+			"CUDA",
+			"3D Reconstruction",
+			"Perception"
+		]
+	},
+	{
+		"title": "LLM Smart-Watch",
+		"folder": "LLM-Smart-Watch",
+		"description": [
+			"Developed an LLM-Smart-Watch, a wearable device integrating AI capabilities through ChatGPT.",
+			"Utilizes an ESP32 microcontroller and C++ programming language to enable real-time interaction with AI services, transforming user engagement with technology.",
+			"Built with FreeRTOS to handle parallel processes, Firebase to store user photos, and SPI to communicate with the display."
+		],
+		"github": "https://github.com/max-proj17/LLM-Smart-Watch",
+		"tags": [
+			"C/C++",
+			"Embedded Systems",
+			"RTOS",
+			"Large Language Models (LLM)",
+			"Firebase",
+			"SPI",
+			"ROS2",
+			"APIs"
+		]
+	},
+	{
+		"title": "Infrared Security System",
+		"folder": "Infrared-Security-System",
+		"description": [
+			"The electric eye safety system uses an infrared beam and receiver with hardware filtering (BJTs, MOSFETs, diodes, capacitors) to detect obstructions and trigger alerts.",
+			"Addresses the need for reliable sensor data in safety-critical applications, functioning well under varying lighting conditions, and includes an SMS alert feature."
+		],
+		"github": "",
+		"tags": [
+			"WiFi",
+			"Diodes",
+			"Signal Processing",
+			"Filtering",
+			"Capacitors",
+			"MOSFET",
+			"Amplifiers",
+			"BJTs",
+			"Raspberry Pi",
+			"Infrared (IR)"
+		]
+	},
+	{
+		"title": "Joystick Controlled Audio Feedback Car",
+		"folder": "sound-car",
+		"description": [
+			"Implemented C-code to turn inputs from two joysticks translated by ADCs into PWM output values for a motor driver that controls 12V motors. Processed all input values into a pseudo normal distribution to create smooth speed transitions.",
+			"Constructed an audio circuit with project partner, utilizing a 555 Timer Voltage Controlled Oscillator, DAC (with I2C), interrupts, amplifier, and speaker, to turn distance measurements from an ultrasonic sensor into audible sound."
+		],
+		"github": "https://github.com/max-proj17/Embedded-Systems-Projects",
+		"tags": [
+			"C",
+			"Oscillators",
+			"Electronics",
+			"I2C",
+			"ATMega328p Microcontroller",
+			"Interrupts",
+			"UART",
+			"Embedded Systems"
+		]
+	},
+	{
+		"title": "Dubious Studio",
+		"folder": "Dubious-Studio",
+		"description": [
+			"Developed an AI-assistive drawing application designed to enhance artists' workflows, facilitate art learning, and accelerate art production.",
+			"Integrated a Style Transfer TensorFlow model and Stable Diffusion (SD) models as widgets, with processing managed by CLIP Drop’s SD API",
+			"Crafted and refined the drawing canvas, incorporating industry-standard controls for enhanced user interaction",
+			"Engineered the program for multithreading, ensuring each AI widget operates on a separate thread for optimal performance."
+		],
+		"github": "https://github.com/max-proj17/Dubious-Studio",
+		"tags": [
+			"Python",
+			"Multithreading",
+			"Object-Oriented Programming",
+			"Large Language Models (LLM)",
+			"PyQt",
+			"Data Structures",
+			"TensorFlow",
+			"APIs",
+			"GUI Design"
+		]
+	}
+]
