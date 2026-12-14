@@ -2,7 +2,8 @@
 
 // import { VercelLogo } from '@/components/TechLogos';
 import { motion } from 'framer-motion';
-import { Github, Linkedin, MessageCircle, Copy, Check, FileDown, User } from 'lucide-react';
+import { MessageCircle, Copy, Check, FileDown, User } from 'lucide-react';
+import { Github, Linkedin } from '@/components/BrandIcons';
 import Link from 'next/link';
 import { useState } from 'react';
 import useSWR from 'swr';

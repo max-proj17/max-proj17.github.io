@@ -7,7 +7,6 @@ import Loading from '@/components/Loading';
 const Home = dynamic(() => import('@/pages/Home'), {
 	loading: () => <Loading />,
 	ssr: false,
-	suspense: true,
 });
 
 export default function HomePage() {

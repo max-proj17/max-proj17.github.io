@@ -1,7 +1,8 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import { Github, ExternalLink } from 'lucide-react';
+import { ExternalLink } from 'lucide-react';
+import { Github } from '@/components/BrandIcons';
 import { ScrollAnimation } from '@/components/ScrollAnimation';
 import React, { useState, useEffect } from "react";
 import Modal from "react-modal";

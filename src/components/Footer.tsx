@@ -2,7 +2,8 @@
 
 
 import Link from 'next/link';
-import { Code2, Github, Linkedin, Mail, Phone } from 'lucide-react';
+import { Code2, Mail, Phone } from 'lucide-react';
+import { Github, Linkedin } from '@/components/BrandIcons';
 
 const Footer = () => {
 	const currentYear = new Date().getFullYear();

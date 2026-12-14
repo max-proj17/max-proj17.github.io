@@ -16,7 +16,7 @@ setInterval(() => {
 	}
 }, 5 * 60 * 1000);
 
-export function middleware(request: NextRequest) {
+export function proxy(request: NextRequest) {
 	const response = NextResponse.next();
 
 	// Security Headers
@@ -29,7 +29,7 @@ export function middleware(request: NextRequest) {
 	response.headers.set('Permissions-Policy', 'camera=(), microphone=(), geolocation=(), interest-cohort=()');
 
 	// Enhanced Rate Limiting
-	const ip = request.ip || 'unknown';
+	const ip = request.headers.get('x-forwarded-for')?.split(',')[0].trim() || 'unknown';
 	const now = Date.now();
 	const requestData = ipRequestMap.get(ip) || { count: 0, timestamp: now };
 
